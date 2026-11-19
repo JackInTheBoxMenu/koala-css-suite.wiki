@@ -1,10 +1,12 @@
-These are the installation instructions for BetterDiscord.
+<img width="364" height="120" img src="https://betterdiscord.app/resources/branding/logo_large.svg" style="width: 10%"/>
+
+BetterDiscord is an open-source client modification for DiscordApp, available on Windows/Mac/Linux. The main advantage of BetterDiscord over it's other contemporaries is it's high degree of customization and freedom. This may come at the downside of a slower and more "bloated" Discord experience and some instability. Being the oldest of the Discord modification clients, it has a [fairly large and extensive documentation repository.](https://docs.betterdiscord.app/)
 
 **Note: This is written with Windows in mind.**
 
 # Prerequisites
 To start off with, make sure you have:
-- [Discord App with BetterDiscord installed](https://betterdiscord.app/)
+- [DiscordApp with BetterDiscord installed](https://betterdiscord.app/)
 - [The BetterDiscord version of Koala CSS Suite](https://github.com/JackInTheBoxMenu/koala-css-suite/releases)
 
 # Instructions
